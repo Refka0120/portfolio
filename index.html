@@ -3,109 +3,172 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-
+  <title>Portfolio - Refka Hanna Ghatas</title>
+  
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Montserrat for sans-serif, Sacramento for signature -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
-<header class="navbar">
-  <div class="logo">
-    <img src="https://via.placeholder.com/50" alt="logo">
+  <!-- Background vertical green bar -->
+  <div class="vertical-bar">
+    <div class="vertical-socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-behance"></i></a>
+    </div>
   </div>
 
-  <nav>
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#" class="active">About Me</a></li>
-      <li><a href="#">My Service</a></li>
-      <li><a href="#">Contact Me</a></li>
-    </ul>
-  </nav>
-</header>
+  <div class="container">
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="https://via.placeholder.com/60x60/0d172e/ffffff?text=Logo" alt="logo" class="logo-img">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#" class="active">ABOUT ME</a></li>
+          <li><a href="#">MY SERVICE</a></li>
+          <li><a href="#">CONTACT ME</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<!-- ================= HERO ================= -->
-<section class="hero">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="name">ReFkA HaNNa GhaTas</h1>
+        <h2 class="title">
+          Product <span class="cyan">And</span><br>
+          <span class="cyan">UI/</span>UX Designer
+        </h2>
+        <p class="description">
+          UX/UI Designer and freelancer experienced<br>
+          in designing Dashboards, digital platforms, and<br>
+          mobile applications. Skilled in UX research, user<br>
+          flows, wireframing,<br>
+          and creating modern UI designs Using Figma.<br>
+          Passionate about building impactful digital<br>
+          products and growing within a creative,<br>
+          collaborative environment.
+        </p>
+      </div>
 
-  <div class="hero-content">
-    <h1 class="name">ReFkA HaNNa GhaTas</h1>
-
-    <h2>
-      Product <span>And</span><br>
-      UI/UX Designer
-    </h2>
-
-    <p>
-      UX/UI Designer and freelancer experienced in designing dashboards,
-      digital platforms, and mobile applications. Skilled in UX research,
-      user flows, wireframing, and creating modern UI designs using Figma.
-    </p>
-
-    <button class="btn">Call me</button>
+      <div class="hero-image-wrapper">
+        <img src="img.jpeg" class="profile-img">
+      </div>
+    </section>
   </div>
 
-  <!-- Profile Image -->
-  <div class="hero-image">
-    <img src="https://via.placeholder.com/300" alt="profile">
+  <!-- Horizontal green bar -->
+  <div class="horizontal-bar">
+    <div class="horizontal-content container">
+      <button class="call-btn">Call me</button>
+      <div class="horizontal-socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
   </div>
 
-  <!-- Decorative Shapes -->
-  <div class="green-vertical"></div>
-  <div class="green-cross"></div>
+  <div class="container">
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects">
+      <h2 class="section-title">My Projects</h2>
+      
+      <div class="projects-layout">
+        <div class="projects-text">
+          <h3>
+            <span class="cyan">Designing<br>Products</span><br>
+            <span class="white small-text">And</span><br>
+            <span class="green">Visuals</span><br>
+            <span class="white small-text">That </span> <span class="green">Actually</span><br>
+            <span class="cyan">Make<br>Sense</span>
+          </h3>
+          <div class="arrow-left"></div>
+        </div>
+        
+        <div class="projects-gallery">
+          <div class="gallery-col">
+            <div class="proj-card brown">
+              <img src="PRO1.png" alt="Project 1">
+            </div>
+            <div class="proj-card beige">
+              <img src="PRO2.png" alt="Project 2" style="filter: invert(1) sepia(1) hue-rotate(320deg) saturate(3);">
+            </div>
+            
+            <div class="proj-card beige">
+              <img src="PRO3.png" alt="Project 2" style="filter: invert(1) sepia(1) hue-rotate(320deg) saturate(3);">
+            </div>
+          </div>
+        
+        </div>
+      </div>
+    </section>
 
-</section>
+    <!-- ================= HOBBIES ================= -->
+    <section class="hobbies">
+      <h2 class="section-title pink">Hobbies</h2>
+      
+      <div class="hobbies-svg-container">
+        <svg viewBox="0 0 1000 750" width="100%" height="100%">
+          <defs>
+            <!-- 1. Face (Orange) -->
+            <clipPath id="cp-face"><polygon points="20,100 300,100 150,440" /></clipPath>
+            <!-- 2. Curly (Cyan) -->
+            <clipPath id="cp-curly"><polygon points="330,130 170,460 360,440" /></clipPath>
+            <!-- 3. Solid Green (Cyan stroke) -->
+            <clipPath id="cp-solid"><polygon points="360,140 390,435 560,420" /></clipPath>
+            <!-- 4. Blue Woman (Magenta) -->
+            <clipPath id="cp-blue"><polygon points="380,110 780,240 580,400" /></clipPath>
+            <!-- 5. Coastal (Green) -->
+            <clipPath id="cp-coast"><polygon points="800,220 980,280 620,410" /></clipPath>
+            <!-- 6. Wave (Magenta) -->
+            <clipPath id="cp-wave"><polygon points="600,430 980,310 350,680" /></clipPath>
+            <!-- 7. Street (Green) -->
+            <clipPath id="cp-street"><polygon points="150,480 560,440 330,700 20,700" /></clipPath>
+          </defs>
 
-<!-- ================= PROJECTS ================= -->
-<section class="projects">
-  <h2 class="section-title">My Projects</h2>
+          <!-- 1. Face -->
+          <image href="C:/Users/COMPU/.gemini/antigravity/brain/26f71208-33e5-4a6d-8efa-ee01881a0606/hobby_face_1778008809876.png" clip-path="url(#cp-face)" x="20" y="100" width="280" height="340" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="20,100 300,100 150,440" fill="none" stroke="#f39c12" stroke-width="8" stroke-linejoin="round"/>
 
-  <div class="projects-container">
+          <!-- 2. Curly -->
+          <image href="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" clip-path="url(#cp-curly)" x="170" y="130" width="190" height="330" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="330,130 170,460 360,440" fill="none" stroke="#00e5ff" stroke-width="8" stroke-linejoin="round"/>
 
-    <div class="project-text">
-      <h3>
-        Designing Products <br>
-        And <span>Visuals</span> <br>
-        That Actually <span>Make Sense</span>
-      </h3>
-    </div>
+          <!-- 3. Solid Green -->
+          <polygon points="360,140 390,435 560,420" fill="#8cc63f" stroke="#00e5ff" stroke-width="8" stroke-linejoin="round"/>
 
-    <div class="project-cards">
-      <img src="https://via.placeholder.com/250" alt="">
-      <img src="https://via.placeholder.com/250" alt="">
-      <img src="https://via.placeholder.com/250" alt="">
-    </div>
+          <!-- 4. Blue Woman -->
+          <image href="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" clip-path="url(#cp-blue)" x="380" y="110" width="400" height="290" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="380,110 780,240 580,400" fill="none" stroke="#ff00a0" stroke-width="8" stroke-linejoin="round"/>
 
+          <!-- 5. Coastal -->
+          <image href="https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=800&q=80" clip-path="url(#cp-coast)" x="620" y="220" width="360" height="190" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="800,220 980,280 620,410" fill="none" stroke="#8cc63f" stroke-width="8" stroke-linejoin="round"/>
+
+          <!-- 6. Wave -->
+          <image href="C:/Users/COMPU/.gemini/antigravity/brain/26f71208-33e5-4a6d-8efa-ee01881a0606/hobby_wave_1778008786190.png" clip-path="url(#cp-wave)" x="350" y="310" width="630" height="370" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="600,430 980,310 350,680" fill="none" stroke="#ff00a0" stroke-width="8" stroke-linejoin="round"/>
+
+          <!-- 7. Street -->
+          <image href="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=800&q=80" clip-path="url(#cp-street)" x="20" y="440" width="540" height="260" preserveAspectRatio="xMidYMid slice" />
+          <polygon points="150,480 560,440 330,700 20,700" fill="none" stroke="#8cc63f" stroke-width="8" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
   </div>
-</section>
 
-<!-- ================= HOBBIES ================= -->
-<section class="hobbies">
-  <h2 class="section-title pink">Hobbies</h2>
-
-  <div class="hobbies-grid">
-
-    <div class="shape triangle">
-      <img src="https://via.placeholder.com/300" alt="">
-    </div>
-
-    <div class="shape small">
-      <img src="https://via.placeholder.com/200" alt="">
-    </div>
-
-    <div class="shape big">
-      <img src="https://via.placeholder.com/400" alt="">
-    </div>
-
-    <div class="shape medium">
-      <img src="https://via.placeholder.com/300" alt="">
-    </div>
-
-  </div>
-
-</section>
-
+  <script src="script.js"></script>
 </body>
 </html>
